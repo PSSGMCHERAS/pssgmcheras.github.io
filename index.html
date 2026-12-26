@@ -4,6 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
   <meta name="theme-color" content="#25282d">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="PSSGM Cheras">
@@ -46,18 +47,17 @@
       -webkit-user-drag: none;
     }
 
-    /* Kawasan klik MASUK */
+    /* KAWASAN KLIK BUTANG MASUK */
     .enter-link {
       position: absolute;
 
-      /* Koordinat kawasan butang */
-      left: 4.5%;
-      top: 65.5%;
-      width: 28%;
+      left: 8.3%;
+      top: 69%;
+      width: 46%;
       height: 12%;
 
       display: block;
-      z-index: 10;
+      z-index: 100;
 
       border-radius: 999px;
       cursor: pointer;
@@ -67,7 +67,7 @@
     }
 
     .enter-link:focus-visible {
-      outline: 4px solid #fff;
+      outline: 4px solid #ffffff;
       outline-offset: 5px;
     }
 
@@ -75,14 +75,16 @@
       background: rgba(255,255,255,0.08);
     }
 
+    /* MOBILE */
     @media (max-width: 600px) {
       .enter-link {
-        left: 4.5%;
-        top: 65.5%;
-        width: 28%;
+        left: 8.3%;
+        top: 69%;
+        width: 46%;
         height: 12%;
       }
     }
+
   </style>
 </head>
 
