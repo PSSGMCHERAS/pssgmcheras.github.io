@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 
-  <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#25282d">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="PSSGM Cheras">
 
@@ -24,6 +24,10 @@
       min-height: 100%;
       background: #25282d;
       font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
     }
 
     /* =========================
@@ -75,7 +79,7 @@
 
       html, body {
         min-height: 100%;
-        background: #ffffff;
+        background: #25282d;
       }
 
       body {
@@ -97,8 +101,8 @@
           22px
           max(18px, env(safe-area-inset-bottom));
 
-        background: #ffffff;
-        color: #25282d;
+        background: #25282d;
+        color: #ffffff;
         overflow: hidden;
       }
 
@@ -110,7 +114,7 @@
       }
 
       .mobile-brand {
-        color: #25282d;
+        color: #ffffff;
         font-size: 13px;
         line-height: 1.5;
         font-weight: 800;
@@ -138,7 +142,7 @@
       }
 
       .welcome {
-        color: #bd8b28;
+        color: #d9b45c;
         font-size: 11px;
         font-weight: 800;
         letter-spacing: 3px;
@@ -147,7 +151,7 @@
 
       .mobile-title {
         margin: 0;
-        color: #25282d;
+        color: #ffffff;
         font-size: clamp(34px, 10vw, 46px);
         line-height: 0.98;
         font-weight: 900;
@@ -157,18 +161,18 @@
 
       .mobile-title span {
         display: block;
-        color: #bd8b28;
+        color: #d4a43d;
       }
 
       .mobile-description {
         max-width: 310px;
         margin: 13px auto 0;
-        color: #555555;
+        color: #d5d5d5;
         font-size: 13px;
         line-height: 1.6;
       }
 
-      /* PESILAT ARTWORK */
+      /* ORIGINAL ARTWORK */
 
       .mobile-visual {
         position: relative;
@@ -180,13 +184,14 @@
         background-repeat: no-repeat;
         background-size: auto 90%;
         background-position: 70% center;
-        background-color: #ffffff;
+        background-color: #25282d;
       }
 
-      /* CLICKABLE MASUK BUTTON IN ARTWORK */
+      /* CLICKABLE BUTTON INSIDE ARTWORK */
 
       .mobile-image-enter {
         position: absolute;
+
         left: 2.5%;
         top: 74%;
         width: 31%;
@@ -203,7 +208,7 @@
       }
 
       .mobile-image-enter:focus-visible {
-        outline: 3px solid #bd8b28;
+        outline: 3px solid #ffffff;
         outline-offset: 3px;
       }
 
@@ -223,7 +228,7 @@
       }
 
       .footer-text {
-        color: #555555;
+        color: #c7c7c7;
         font-size: 9px;
         line-height: 1.6;
         font-weight: 700;
@@ -238,6 +243,7 @@
   <!-- DESKTOP VERSION -->
 
   <main class="desktop-view">
+
     <div class="desktop-hero">
 
       <img
@@ -253,6 +259,7 @@
       ></a>
 
     </div>
+
   </main>
 
 
@@ -292,7 +299,7 @@
     </section>
 
 
-    <!-- ARTWORK + CLICKABLE MASUK -->
+    <!-- ARTWORK + CLICKABLE MASUK BUTTON -->
 
     <div class="mobile-visual">
 
