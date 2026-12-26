@@ -30,11 +30,9 @@
       min-height: 100vh;
     }
 
-    a {
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    /* DESKTOP VIEW */
+    /* =========================
+       DESKTOP VIEW
+    ========================= */
 
     .desktop-view {
       display: block;
@@ -69,7 +67,9 @@
       cursor: pointer;
     }
 
-    /* MOBILE VIEW */
+    /* =========================
+       MOBILE VIEW
+    ========================= */
 
     .mobile-view {
       display: none;
@@ -95,14 +95,18 @@
         min-height: 100dvh;
         display: flex;
         flex-direction: column;
+
         padding:
           max(22px, env(safe-area-inset-top))
           22px
           max(18px, env(safe-area-inset-bottom));
+
         background: #25282d;
         color: #ffffff;
         overflow: hidden;
       }
+
+      /* HEADER */
 
       .mobile-header {
         text-align: center;
@@ -129,6 +133,8 @@
         letter-spacing: 1px;
         transform: skew(-8deg);
       }
+
+      /* TITLE */
 
       .mobile-content {
         text-align: center;
@@ -166,58 +172,47 @@
         line-height: 1.6;
       }
 
-   
-.mobile-visual {
-  width: calc(100% + 44px);
-  height: clamp(230px, 36svh, 340px);
-  margin: 20px -22px 0;
-  background-image: url("hero-pesilat.png");
-  background-repeat: no-repeat;
-  background-size: auto 80%;
-  background-position: 25% center;
-  background-color: #25282d;
-}
-.mobile-visual {
-  position: relative;
-}
+      /* ORIGINAL ARTWORK */
 
-.mobile-visual::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  bottom: 0;
-  width: 100%;
-  height: 30%;
-  background: #25282d;
-}
-
-      .mobile-action {
+      .mobile-visual {
         position: relative;
-        z-index: 2;
-        margin-top: -5px;
-        text-align: center;
+        width: calc(100% + 44px);
+        height: clamp(230px, 36svh, 340px);
+        margin: 20px -22px 0;
+
+        background-image: url("hero-pesilat.png");
+        background-repeat: no-repeat;
+        background-size: auto 90%;
+        background-position: 70% center;
+        background-color: #25282d;
       }
 
-      .mobile-enter {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        width: 100%;
-        min-height: 58px;
-        padding: 15px 24px;
-        border-radius: 50px;
-        background: linear-gradient(135deg, #e3bd59, #a87512);
-        color: #ffffff;
-        text-decoration: none;
-        font-size: 19px;
-        font-weight: 900;
-        letter-spacing: 1px;
-        box-shadow: 0 5px 18px rgba(0,0,0,0.35);
+      /* CLICKABLE BUTTON INSIDE ARTWORK */
+
+      .mobile-image-enter {
+        position: absolute;
+
+        left: 2.5%;
+        top: 74%;
+        width: 31%;
+        height: 12%;
+
+        display: block;
+        z-index: 20;
+
+        border-radius: 999px;
+        cursor: pointer;
+
+        -webkit-tap-highlight-color: transparent;
+        touch-action: manipulation;
       }
 
-      .mobile-enter:active {
-        transform: scale(0.98);
+      .mobile-image-enter:focus-visible {
+        outline: 3px solid #ffffff;
+        outline-offset: 3px;
       }
+
+      /* FOOTER */
 
       .mobile-footer {
         margin-top: auto;
@@ -245,9 +240,12 @@
 
 <body>
 
-  <!-- DESKTOP -->
+  <!-- DESKTOP VERSION -->
+
   <main class="desktop-view">
+
     <div class="desktop-hero">
+
       <img
         class="desktop-art"
         src="hero-pesilat.png"
@@ -257,15 +255,20 @@
       <a
         class="desktop-enter"
         href="https://script.google.com/macros/s/AKfycbwEUY0mLhCHx91rdVNsYIu0LqcIs5xVQQ--xbAh-GqLevWn2NL1H2rGx1OOhT8gPzue/exec"
-        aria-label="Masuk ke portal PSSGM Cheras"
+        aria-label="Masuk ke Portal PSSGM Cheras"
       ></a>
+
     </div>
+
   </main>
 
-  <!-- MOBILE -->
+
+  <!-- MOBILE VERSION -->
+
   <main class="mobile-view">
 
     <header class="mobile-header">
+
       <div class="mobile-brand">
         PERTUBUHAN SILAT SENI GAYONG MALAYSIA
       </div>
@@ -273,10 +276,15 @@
       <div class="mobile-branch">
         CAWANGAN CHERAS
       </div>
+
     </header>
 
+
     <section class="mobile-content">
-      <div class="welcome">SELAMAT DATANG KE</div>
+
+      <div class="welcome">
+        SELAMAT DATANG KE
+      </div>
 
       <h1 class="mobile-title">
         PORTAL DIGITAL
@@ -287,29 +295,35 @@
         Platform rasmi perkhidmatan digital bagi pengurusan
         keahlian, gelanggang dan aktiviti cawangan.
       </p>
+
     </section>
 
-    <div
-      class="mobile-visual"
-      role="img"
-      aria-label="Pesilat Seni Gayong"
-    ></div>
 
-    <div class="mobile-action">
+    <!-- ARTWORK + CLICKABLE MASUK BUTTON -->
+
+    <div class="mobile-visual">
+
       <a
-        class="mobile-enter"
+        class="mobile-image-enter"
         href="https://script.google.com/macros/s/AKfycbwEUY0mLhCHx91rdVNsYIu0LqcIs5xVQQ--xbAh-GqLevWn2NL1H2rGx1OOhT8gPzue/exec"
-      >
-        MASUK &nbsp; →
-      </a>
+        aria-label="Masuk ke Portal Digital PSSGM"
+        title="Masuk ke portal"
+      ></a>
+
     </div>
 
+
+    <!-- FOOTER -->
+
     <footer class="mobile-footer">
+
       <div class="footer-line"></div>
+
       <div class="footer-text">
         PORTAL DIGITAL RASMI<br>
         PSSGM CAWANGAN CHERAS
       </div>
+
     </footer>
 
   </main>
