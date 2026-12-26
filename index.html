@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="ms">
 <head>
@@ -6,54 +7,104 @@
   <meta name="theme-color" content="#25282d">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="PSSGM Cheras">
+
   <title>Portal Digital Rasmi · PSSGM Cawangan Cheras</title>
+
   <link rel="apple-touch-icon" href="icon-180.png">
   <link rel="manifest" href="manifest.json">
+
   <style>
-    * { box-sizing: border-box; }
-    html, body { margin: 0; min-height: 100%; background: #25282d; }
-    body { font-family: Arial, Helvetica, sans-serif; }
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      min-height: 100%;
+      background: #25282d;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
     .hero {
       position: relative;
       width: 100%;
       max-width: 1728px;
       margin: 0 auto;
       line-height: 0;
+      overflow: hidden;
     }
+
     .hero-art {
       display: block;
       width: 100%;
       height: auto;
+      pointer-events: none;
+      user-select: none;
+      -webkit-user-drag: none;
     }
-    /* Real clickable link placed over the MASUK artwork. */
+
+    /* Kawasan klik MASUK */
     .enter-link {
       position: absolute;
-      left: 5.05%;
-      top: 66.55%;
-      width: 26.1%;
-      height: 9.8%;
+
+      /* Koordinat kawasan butang */
+      left: 4.5%;
+      top: 65.5%;
+      width: 28%;
+      height: 12%;
+
       display: block;
+      z-index: 10;
+
       border-radius: 999px;
       cursor: pointer;
+
       -webkit-tap-highlight-color: transparent;
+      touch-action: manipulation;
     }
+
     .enter-link:focus-visible {
       outline: 4px solid #fff;
       outline-offset: 5px;
     }
+
+    .enter-link:active {
+      background: rgba(255,255,255,0.08);
+    }
+
     @media (max-width: 600px) {
-      .enter-link { left: 5.05%; top: 66.55%; width: 26.1%; height: 9.8%; }
+      .enter-link {
+        left: 4.5%;
+        top: 65.5%;
+        width: 28%;
+        height: 12%;
+      }
     }
   </style>
 </head>
+
 <body>
+
   <main class="hero">
-    <img class="hero-art" src="hero-pesilat.png"
-         alt="Portal Digital Rasmi PSSGM Cawangan Cheras. Klik Masuk untuk membuka portal.">
-    <a class="enter-link"
-       href="https://script.google.com/macros/s/AKfycbwEUY0mLhCHx91rdVNsYIu0LqcIs5xVQQ--xbAh-GqLevWn2NL1H2rGx1OOhT8gPzue/exec"
-       aria-label="Masuk ke Portal Digital PSSGM Cawangan Cheras"
-       title="Masuk ke portal"></a>
+
+    <img
+      class="hero-art"
+      src="hero-pesilat.png"
+      alt="Portal Digital Rasmi PSSGM Cawangan Cheras"
+    >
+
+    <a
+      class="enter-link"
+      href="https://script.google.com/macros/s/AKfycbwEUY0mLhCHx91rdVNsYIu0LqcIs5xVQQ--xbAh-GqLevWn2NL1H2rGx1OOhT8gPzue/exec"
+      aria-label="Masuk ke Portal Digital PSSGM Cawangan Cheras"
+      title="Masuk ke portal"
+    ></a>
+
   </main>
+
 </body>
 </html>
+```
