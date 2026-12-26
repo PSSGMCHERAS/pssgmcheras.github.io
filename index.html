@@ -1,27 +1,59 @@
-
 <!DOCTYPE html>
 <html lang="ms">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <title>Portal Digital PSSGM Cheras</title>
-
   <meta name="theme-color" content="#25282d">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="PSSGM Cheras">
-
-  <link rel="manifest" href="manifest.json">
+  <title>Portal Digital Rasmi · PSSGM Cawangan Cheras</title>
   <link rel="apple-touch-icon" href="icon-180.png">
-
-  <script>
-    window.location.replace(
-      "https://script.google.com/macros/s/AKfycbwEUY0mLhCHx91rdVNsYIu0LqcIs5xVQQ--xbAh-GqLevWn2NL1H2rGx1OOhT8gPzue/exec"
-    );
-  </script>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; background: #25282d; }
+    body { font-family: Arial, Helvetica, sans-serif; }
+    .hero {
+      position: relative;
+      width: 100%;
+      max-width: 1728px;
+      margin: 0 auto;
+      line-height: 0;
+    }
+    .hero-art {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    /* Real clickable link placed over the MASUK artwork. */
+    .enter-link {
+      position: absolute;
+      left: 5.05%;
+      top: 66.55%;
+      width: 26.1%;
+      height: 9.8%;
+      display: block;
+      border-radius: 999px;
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .enter-link:focus-visible {
+      outline: 4px solid #fff;
+      outline-offset: 5px;
+    }
+    @media (max-width: 600px) {
+      .enter-link { left: 5.05%; top: 66.55%; width: 26.1%; height: 9.8%; }
+    }
+  </style>
 </head>
 <body>
-  <p>Portal Digital Rasmi PSSGM Cawangan Cheras</p>
-  <p>Sedang membuka portal...</p>
+  <main class="hero">
+    <img class="hero-art" src="hero-pesilat.png"
+         alt="Portal Digital Rasmi PSSGM Cawangan Cheras. Klik Masuk untuk membuka portal.">
+    <a class="enter-link"
+       href="https://script.google.com/macros/s/AKfycbwEUY0mLhCHx91rdVNsYIu0LqcIs5xVQQ--xbAh-GqLevWn2NL1H2rGx1OOhT8gPzue/exec"
+       aria-label="Masuk ke Portal Digital PSSGM Cawangan Cheras"
+       title="Masuk ke portal"></a>
+  </main>
 </body>
 </html>
